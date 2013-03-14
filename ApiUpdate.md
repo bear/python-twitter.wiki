@@ -1,6 +1,7 @@
 # v1 API functions
 * `GetSearch`
  * sebastianw
+ * **done**
 * `GetTrendsCurrent`
 * `GetTrendsWoeid`
 * `GetTrendsDaily`
