@@ -1,6 +1,6 @@
 # v1 API functions
 * `GetSearch`
- * swiesinger
+ * sebastianw
 * `GetTrendsCurrent`
 * `GetTrendsWoeid`
 * `GetTrendsDaily`
