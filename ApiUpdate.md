@@ -10,6 +10,7 @@
 * `GetFriendsTimeline`
 * `GetUserTimeline`
  * sebastianw
+ * **done**
 * `GetStatus`
 * `DestroyStatus`
 * `PostUpdate`
