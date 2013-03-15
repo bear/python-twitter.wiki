@@ -45,6 +45,7 @@
 * `GetRateLimitStatus`
 
 ## JSON functions
+Has the JSON structure changed for them?
 
 * `DirectMessage.NewFromJsonDict`
 * `Hashtag.NewFromJsonDict`
