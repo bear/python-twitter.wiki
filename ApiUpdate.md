@@ -44,6 +44,7 @@
 * `GetUserByEmail`
 * `VerifyCredentials`
  * sebastianw
+ * **no change**
 * `GetRateLimitStatus`
 
 ## JSON functions
