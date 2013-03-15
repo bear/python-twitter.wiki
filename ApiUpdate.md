@@ -43,6 +43,7 @@
 * `GetLists`
 * `GetUserByEmail`
 * `VerifyCredentials`
+ * sebastianw
 * `GetRateLimitStatus`
 
 ## JSON functions
