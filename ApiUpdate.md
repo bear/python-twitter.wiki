@@ -1,4 +1,5 @@
-# v1 API functions
+## v1 twitter.Api functions 
+
 * `GetSearch`
  * sebastianw
  * **done**
@@ -42,3 +43,13 @@
 * `GetUserByEmail`
 * `VerifyCredentials`
 * `GetRateLimitStatus`
+
+## JSON functions
+
+* `DirectMessage.NewFromJsonDict`
+* `Hashtag.NewFromJsonDict`
+* `List.NewFromJsonDict`
+* `Status.NewFromJsonDict`
+* `Trend.NewFromJsonDict`
+* `Url.NewFromJsonDict`
+* `User.NewFromJsonDict`
