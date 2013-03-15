@@ -51,6 +51,7 @@ Has the JSON structure changed for them?
 * `Hashtag.NewFromJsonDict`
 * `List.NewFromJsonDict`
 * `Status.NewFromJsonDict`
+ * sebastianw
 * `Trend.NewFromJsonDict`
 * `Url.NewFromJsonDict`
 * `User.NewFromJsonDict`
