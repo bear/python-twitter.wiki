@@ -9,6 +9,7 @@
 * `GetTrendsWeekly`
 * `GetFriendsTimeline`
 * `GetUserTimeline`
+ * sebastianw
 * `GetStatus`
 * `DestroyStatus`
 * `PostUpdate`
