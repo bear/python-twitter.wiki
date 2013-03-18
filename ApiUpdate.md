@@ -28,7 +28,7 @@
 * `GetFriends`
  * bear **done**
 * `GetFriendIDs`
- * bear
+ * bear **done**
 * `GetFollowerIDs`
 * `GetFollowers`
 * `GetFeatured`
