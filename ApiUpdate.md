@@ -14,7 +14,7 @@
 * `PostUpdate`
  * bear **done**
 * `PostRetweet`
- * bear
+ * bear **done**
 * `GetUserRetweets`
 * `GetReplies`
 * `GetRetweets`
