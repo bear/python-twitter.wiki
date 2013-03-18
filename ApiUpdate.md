@@ -26,6 +26,7 @@
 * `GetRetweetsOfMe`
  * bear **done**
 * `GetFriends`
+ * bear **done**
 * `GetFriendIDs`
 * `GetFollowerIDs`
 * `GetFollowers`
