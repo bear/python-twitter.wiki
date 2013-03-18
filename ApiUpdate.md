@@ -14,6 +14,7 @@
 * `GetStatus`
 * `DestroyStatus`
 * `PostUpdate`
+ * bear
 * `PostRetweet`
 * `GetUserRetweets`
 * `GetReplies`
