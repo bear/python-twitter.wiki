@@ -19,6 +19,7 @@
  * bear **done**
  * ** Note ** we may want to deprecate this, it's now a special case of GetUserTimeline()
 * `GetReplies`
+ * bear
 * `GetRetweets`
 * `GetRetweetsOfMe`
 * `GetFriends`
