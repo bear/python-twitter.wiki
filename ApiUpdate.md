@@ -1,20 +1,18 @@
 ## v1 twitter.Api functions 
 
 * `GetSearch`
- * sebastianw
- * **done**
+ * sebastianw **done**
 * `GetTrendsCurrent`
 * `GetTrendsWoeid`
 * `GetTrendsDaily`
 * `GetTrendsWeekly`
 * `GetFriendsTimeline`
 * `GetUserTimeline`
- * sebastianw
- * **done**
+ * sebastianw **done**
 * `GetStatus`
 * `DestroyStatus`
 * `PostUpdate`
- * bear
+ * bear **done**
 * `PostRetweet`
 * `GetUserRetweets`
 * `GetReplies`
@@ -45,8 +43,7 @@
 * `GetLists`
 * `GetUserByEmail`
 * `VerifyCredentials`
- * sebastianw
- * **no change**
+ * sebastianw **no change**
 * `GetRateLimitStatus`
 
 ## JSON functions
@@ -56,8 +53,7 @@ Has the JSON structure changed for them?
 * `Hashtag.NewFromJsonDict`
 * `List.NewFromJsonDict`
 * `Status.NewFromJsonDict`
- * sebastianw
- * **done** but review appreciated, there is a lot of stuff in this class
+ * sebastianw **done** but review appreciated, there is a lot of stuff in this class
 * `Trend.NewFromJsonDict`
 * `Url.NewFromJsonDict`
 * `User.NewFromJsonDict`
