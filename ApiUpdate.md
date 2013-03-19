@@ -3,9 +3,13 @@
 * `GetSearch`
  * sebastianw **done**
 * `GetTrendsCurrent`
+ * sebastianw
 * `GetTrendsWoeid`
+ * sebastianw
 * `GetTrendsDaily`
+ * sebastianw **REMOVED** no longer available
 * `GetTrendsWeekly`
+ * sebastianw **REMOVED** no longer available
 * `GetFriendsTimeline`
 * `GetUserTimeline`
  * sebastianw **done**
