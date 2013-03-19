@@ -69,5 +69,6 @@ Has the JSON structure changed for them?
 * `Status.NewFromJsonDict`
  * sebastianw **done** but review appreciated, there is a lot of stuff in this class
 * `Trend.NewFromJsonDict`
+ * sebastianw **done**
 * `Url.NewFromJsonDict`
 * `User.NewFromJsonDict`
