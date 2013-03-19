@@ -3,9 +3,9 @@
 * `GetSearch`
  * sebastianw **done**
 * `GetTrendsCurrent`
- * sebastianw
+ * sebastianw **done**
 * `GetTrendsWoeid`
- * sebastianw
+ * sebastianw **done**
 * `GetTrendsDaily`
  * sebastianw **REMOVED** no longer available
 * `GetTrendsWeekly`
