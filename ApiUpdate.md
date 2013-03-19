@@ -34,7 +34,7 @@
 * `GetFeatured`
 * `UsersLookup`
 * `GetUser`
- * sebastianw
+ * sebastianw **done**
 * `GetDirectMessages`
 * `GetSentDirectMessages`
 * `PostDirectMessage`
