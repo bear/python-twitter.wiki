@@ -59,6 +59,8 @@
 * `VerifyCredentials`
  * sebastianw **no change**
 * `GetRateLimitStatus`
+* `GetUsersSearch`
+ * bear **done (added)**
 
 ## JSON functions
 Has the JSON structure changed for them?
