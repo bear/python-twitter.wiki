@@ -13,7 +13,7 @@
 * `GetFriendsTimeline`
  * sebastianw **REMOVED** deprecated, use `GetHomeTimeline`
 * `GetHomeTimeline`
- * sebastianw **new**
+ * sebastianw **new**, **done**
 * `GetUserTimeline`
  * sebastianw **done**
 * `GetStatus`
