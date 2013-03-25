@@ -11,6 +11,9 @@
 * `GetTrendsWeekly`
  * sebastianw **REMOVED** no longer available
 * `GetFriendsTimeline`
+ * sebastianw **REMOVED** deprecated, use `GetHomeTimeline`
+* `GetHomeTimeline`
+ * sebastianw **new**
 * `GetUserTimeline`
  * sebastianw **done**
 * `GetStatus`
