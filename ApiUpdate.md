@@ -17,7 +17,9 @@
 * `GetUserTimeline`
  * sebastianw **done**
 * `GetStatus`
+ * sebastianw
 * `DestroyStatus`
+ * sebastianw
 * `PostUpdate`
  * bear **done**
 * `PostRetweet`
