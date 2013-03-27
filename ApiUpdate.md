@@ -50,6 +50,8 @@
 * `DestroyDirectMessage`
 * `CreateFriendship`
 * `DestroyFriendship`
+* `GetFavorite`
+ * fukkyy **done**
 * `CreateFavorite`
 * `DestroyFavorite`
 * `GetFavorites`
