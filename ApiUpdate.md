@@ -66,6 +66,7 @@
 * `VerifyCredentials`
  * sebastianw **no change**
 * `GetRateLimitStatus`
+ * bear **done**
 * `GetUsersSearch`
  * bear **done (added)**
 
