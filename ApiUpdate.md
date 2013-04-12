@@ -39,13 +39,13 @@
 * `GetFriendIDs`
  * bear **done**
 * `GetFollowerIDs`
- * sebastianw
+ * sebastianw **done**
 * `GetFollowers`
- * sebastianw
+ * sebastianw **done**
 * `GetFeatured`
- * sebastianw
+ * sebastianw **REMOVED** no longer available
 * `UsersLookup`
- * sebastianw
+ * sebastianw **done**
 * `GetUser`
  * sebastianw **done**
 * `GetDirectMessages`
