@@ -57,12 +57,17 @@
 * `DestroyDirectMessage`
  * sebastianw **done**
 * `CreateFriendship`
+ * sebastianw
 * `DestroyFriendship`
+ * sebastianw
 * `GetFavorite`
  * fukkyy **done**
 * `CreateFavorite`
+ * sebastianw
 * `DestroyFavorite`
+ * sebastianw
 * `GetFavorites`
+ * sebastianw
 * `GetMentions`
 * `CreateList`
 * `DestroyList`
