@@ -67,12 +67,16 @@
 * `GetFavorites`
  * fukkyy **done**
 * `GetMentions`
+ * sebastianw
 * `CreateList`
+ * sebastianw
 * `DestroyList`
+ * sebastianw
+* `GetLists`
+ * sebastianw
 * `CreateSubscription`
 * `DestroySubscription`
 * `GetSubscriptions`
-* `GetLists`
 * `GetUserByEmail`
 * `VerifyCredentials`
  * sebastianw **no change**
