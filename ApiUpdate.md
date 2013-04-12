@@ -60,14 +60,12 @@
  * sebastianw
 * `DestroyFriendship`
  * sebastianw
-* `GetFavorite`
- * fukkyy **done**
 * `CreateFavorite`
- * sebastianw
+ * sebastianw **done**
 * `DestroyFavorite`
- * sebastianw
+ * sebastianw **done**
 * `GetFavorites`
- * sebastianw
+ * fukkyy **done**
 * `GetMentions`
 * `CreateList`
 * `DestroyList`
