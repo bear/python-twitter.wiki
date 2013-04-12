@@ -57,9 +57,9 @@
 * `DestroyDirectMessage`
  * sebastianw **done**
 * `CreateFriendship`
- * sebastianw
+ * sebastianw **done**
 * `DestroyFriendship`
- * sebastianw
+ * sebastianw **done**
 * `CreateFavorite`
  * sebastianw **done**
 * `DestroyFavorite`
