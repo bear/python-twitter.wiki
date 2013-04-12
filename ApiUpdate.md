@@ -67,13 +67,13 @@
 * `GetFavorites`
  * fukkyy **done**
 * `GetMentions`
- * sebastianw
+ * sebastianw **done**
 * `CreateList`
- * sebastianw
+ * sebastianw **done**
 * `DestroyList`
- * sebastianw
+ * sebastianw **done**
 * `GetLists`
- * sebastianw
+ * sebastianw **done**
 * `CreateSubscription`
 * `DestroySubscription`
 * `GetSubscriptions`
