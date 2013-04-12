@@ -49,9 +49,13 @@
 * `GetUser`
  * sebastianw **done**
 * `GetDirectMessages`
+ * sebastianw
 * `GetSentDirectMessages`
+ * sebastianw
 * `PostDirectMessage`
+ * sebastianw
 * `DestroyDirectMessage`
+ * sebastianw
 * `CreateFriendship`
 * `DestroyFriendship`
 * `GetFavorite`
