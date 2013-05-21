@@ -75,11 +75,11 @@
 * `GetLists`
  * sebastianw **done**
 * `CreateSubscription`
- * sebastianw
+ * sebastianw **done**
 * `DestroySubscription`
- * sebastianw
+ * sebastianw **done**
 * `GetSubscriptions`
- * sebastianw
+ * sebastianw **done**
 * `GetUserByEmail`
  * sebastianw **REMOVED** no longer available
 * `VerifyCredentials`
