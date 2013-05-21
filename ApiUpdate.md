@@ -78,6 +78,7 @@
 * `DestroySubscription`
 * `GetSubscriptions`
 * `GetUserByEmail`
+ * sebastianw
 * `VerifyCredentials`
  * sebastianw **no change**
 * `GetRateLimitStatus`
