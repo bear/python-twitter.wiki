@@ -7,11 +7,11 @@ If your coming from the previous versions of python-twitter (pre v1.0) and are t
 * `GetFeatured`
 * `GetUserByEmail`
 
-New Methods
+##New Methods
 * `GetHomeTimeline`
 * `GetRateLimitStatus`
 
-Gotchas
+##Gotchas
 * Some methods now require named parameters. This was done because the prior method would "guess" if the parameter was a user id or a screen name.
 ** 'GetLists'
 ** 'createFriendship'
