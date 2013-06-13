@@ -1,6 +1,7 @@
 A version of GetFollowers() that pulls chunks of results so you don't get rate limited.
 
   def GetFollowers(self, user_id=None, screen_name=None, cursor=-1, skip_status=False, include_user_entities=False, count=10):
+
     '''Fetch the sequence of twitter.User instances, one for each follower
 
     The twitter.Api instance must be authenticated.
