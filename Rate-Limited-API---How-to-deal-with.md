@@ -1,3 +1,13 @@
+Below is one way of dealing with the RateLimit error - hack the code so you don't make as many requests. 
+
+Sebastian pointed out on the list that a better way is to use the new bulk ID methods
+
+ https://dev.twitter.com/docs/api/1.1/get/followers/ids
+
+And then walk thru that using your code.  This is a change that we are chewing on for the next python-twitter update.
+
+
+
 A version of GetFollowers() that pulls chunks of results so you don't get rate limited.
 
   def GetFollowers(self, user_id=None, screen_name=None, cursor=-1, skip_status=False, include_user_entities=False, count=10):
