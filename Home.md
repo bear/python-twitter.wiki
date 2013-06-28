@@ -6,7 +6,7 @@ Author: The Python-Twitter Developers <python-twitter@googlegroups.com>
 
 ## Introduction
 
-This library no longer works.
+
 
 This library provides a pure Python interface for the [Twitter API](https://dev.twitter.com/).
 
