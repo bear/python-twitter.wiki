@@ -9,7 +9,7 @@ And then walk thru that using your code.  This is a change that we are chewing o
 
 
 A version of GetFollowers() that pulls chunks of results so you don't get rate limited.
-
+```
   def GetFollowers(self, user_id=None, screen_name=None, cursor=-1, skip_status=False, include_user_entities=False, count=10):
 
     '''Fetch the sequence of twitter.User instances, one for each follower
@@ -68,3 +68,4 @@ A version of GetFollowers() that pulls chunks of results so you don't get rate l
         ratelimited = True
         break
     return (cursor, result, ratelimited)
+```
