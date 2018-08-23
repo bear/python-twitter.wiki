@@ -26,9 +26,12 @@ Alternatively use `pip`:
  
     $ pip install -r requirements.txt
 
-Download the latest `python-twitter` library from: http://code.google.com/p/python-twitter/
+Download the latest `python-twitter` library from: https://github.com/bear/python-twitter
+or simply install it with:
 
-Extract the source distribution and run:
+`pip install python-twitter`
+
+If you prefer to build from source, extract the source distribution and run:
 
 ```
 $ python setup.py build
