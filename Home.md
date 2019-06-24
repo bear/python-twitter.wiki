@@ -8,9 +8,9 @@ Author: The Python-Twitter Developers <python-twitter@googlegroups.com>
 
 
 
-This library provides a pure Python interface for the [Twitter API](https://dev.twitter.com/).
+This library provides a pure Python interface for the [Twitter API](https://developer.twitter.com/).
 
-[Twitter](http://twitter.com) provides a service that allows people to connect via the web, IM, and SMS. Twitter exposes a [web services API](http://dev.twitter.com/docs) and this library is intended to make it even easier for Python programmers to use.
+[Twitter](http://twitter.com) provides a service that allows people to connect via the web, IM, and SMS. Twitter exposes a [web API](http://developer.twitter.com) and this library is intended to make it even easier for Python programmers to use.
 
 ## Building
 
@@ -65,7 +65,7 @@ Check out the latest development version anonymously with:
 
 ## Documentation
 
-View the last release API documentation at: [http://dev.twitter.com/doc](http://dev.twitter.com/doc)
+View the last release API documentation at: [http://developer.twitter.com/doc](http://developer.twitter.com)
 
 ## Using
 
