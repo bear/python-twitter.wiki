@@ -2,7 +2,7 @@ Below is one way of dealing with the RateLimit error - hack the code so you don'
 
 Sebastian pointed out on the list that a better way is to use the new bulk ID methods
 
- https://dev.twitter.com/docs/api/1.1/get/followers/ids
+ https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/api-reference/get-followers-ids.html
 
 And then walk thru that using your code.  This is a change that we are chewing on for the next python-twitter update.
 
